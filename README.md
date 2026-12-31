@@ -160,7 +160,7 @@ For authorized security testing and red team lab use only.
 <p align="center">
     &copy;
     Copyright 2023-2026 
-    <a href="https://github.com/matrixtm26">@MatrixTM26</a>
+    <a href="https://github.com/karenarchives">@karenarchives</a>
     &nbsp;
     &middot;
     &nbsp;
@@ -173,5 +173,5 @@ For authorized security testing and red team lab use only.
 
 ## Contact
 
-[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:karenagusw@gmail.com)
 
